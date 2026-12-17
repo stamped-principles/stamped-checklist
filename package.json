@@ -44,7 +44,7 @@
         "esbuild": "^0.28.1"
     },
     "devDependencies": {
-        "@chromatic-com/playwright": "^0.13.2",
+        "@chromatic-com/playwright": "^1.1.2",
         "@playwright/test": "^1.65.0",
         "@storybook/html-vite": "^10.3.5",
         "@vitest/coverage-v8": "^5.0.1",
@@ -55,7 +55,7 @@
         "istanbul-reports": "^3.2.0",
         "jsdom": "^29.0.2",
         "prettier": "^3.1.0",
-        "storybook": "^10.3.5",
+        "storybook": "^10.6.10",
         "vite": "^8.3.5",
         "vitest": "^5.0.1"
     }
