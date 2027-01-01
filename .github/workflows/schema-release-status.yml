@@ -22,7 +22,7 @@ jobs:
               with:
                   ref: ${{ github.event.pull_request.base.sha }}
                   persist-credentials: false
-            - uses: actions/github-script@v8
+            - uses: actions/github-script@v9
               with:
                   script: |
                       const publish = require('./.github/scripts/schema-release-status.cjs');
